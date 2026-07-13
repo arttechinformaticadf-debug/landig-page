@@ -1,0 +1,23 @@
+ARTTECH — SITE ETAPA 1
+
+Arquivos:
+- index.html
+- style.css
+- script.js
+- assets/logo-arttech.jpg
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra o arquivo index.html no navegador.
+
+WhatsApp configurado:
+(61) 99196-5997
+
+Google Maps configurado:
+https://maps.app.goo.gl/S42sEPWF7qtAQntc7
+
+Próxima etapa recomendada:
+- Inserir fotos reais de serviços
+- Adicionar avaliações reais do Google
+- Criar páginas específicas de serviços
+- Configurar domínio e hospedagem
